@@ -609,3 +609,10 @@ button {
         appearance: none;
     }
 }
+
+@media (hover: none) and (pointer: coarse) {
+    .shuffle-button:not(.active):hover {
+        background: transparent;
+        color: #b58b9a;
+    }
+}
