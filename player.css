@@ -590,3 +590,10 @@ button {
     }
 
 }
+
+@media screen and (max-width: 480px) {
+    .show-player-button svg {
+        transform: rotate(180deg);
+        -webkit-transform: rotate(180deg);
+    }
+}
