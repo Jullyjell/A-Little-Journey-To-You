@@ -54,6 +54,19 @@
                 </svg>
             </button>
 
+            <button
+                class="icon-button hide-player-button"
+                id="hidePlayerButton"
+                type="button"
+                aria-label="Hide music player"
+                title="Hide Player"
+            >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+                </svg>
+            </button>
+
+
         </div>
 
         <div class="player-controls">
@@ -140,7 +153,18 @@
 
     </section>
 
-    <!-- Audio element -->
+    <button
+        class="show-player-button"
+        id="showPlayerButton"
+        type="button"
+        aria-label="Show music player"
+        title="Show Music Player"
+    >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m9 18 6-6-6-6"/>
+        </svg>
+    </button>
+
     <audio id="playlistAudio" preload="metadata"></audio>
 
     <script src="player.js"></script>

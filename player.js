@@ -20,6 +20,10 @@ const durationTimeText = document.getElementById("durationTime");
 
 const playerHint = document.getElementById("playerHint");
 
+const hidePlayerButton = document.getElementById("hidePlayerButton");
+const showPlayerButton = document.getElementById("showPlayerButton");
+
+const musicPlayer = document.querySelector(".music-player");
 
 // =====================================
 // 2. DATA PLAYLIST
@@ -348,3 +352,25 @@ audio.addEventListener("error", () => {
 // =====================================
 
 loadTrack(currentTrack);
+
+
+// =====================================
+// 19. HIDE & UNHIDE MUSIC PLAYER
+// =====================================
+
+hidePlayerButton.addEventListener("click", () => {
+
+    musicPlayer.classList.add("is-hidden");
+
+    showPlayerButton.classList.add("is-visible");
+
+});
+
+
+showPlayerButton.addEventListener("click", () => {
+
+    musicPlayer.classList.remove("is-hidden");
+
+    showPlayerButton.classList.remove("is-visible");
+
+});

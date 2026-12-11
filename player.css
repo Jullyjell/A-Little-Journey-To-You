@@ -477,3 +477,179 @@ button {
         display: none;
     }
 }
+
+
+/* =================================
+   HIDE & UNHIDE PLAYER
+================================= */
+
+/* Hide button */
+
+.hide-player-button {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    color: #b58b9a;
+}
+
+.hide-player-button:hover {
+    background: #fff0f4;
+    color: #d47f9c;
+}
+
+
+/* Unhide button */
+
+.show-player-button {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translate(100%, -50%);
+
+    width: 36px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #d98ba8;
+    color: white;
+
+    border: none;
+    border-radius: 14px 0 0 14px;
+
+    box-shadow: -3px 4px 15px rgba(174, 111, 132, 0.2);
+
+    cursor: pointer;
+    z-index: 10000;
+
+    transition: transform 0.4s ease;
+}
+
+.show-player-button svg {
+    width: 20px;
+    height: 20px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* =================================
+   PLAYER HIDDEN STATE
+================================= */
+
+.music-player {
+    transition: transform 0.4s ease;
+}
+
+.music-player.is-hidden {
+    transform: translateX(calc(100% + 40px));
+}
+
+.show-player-button.is-visible {
+    transform: translate(0, -50%);
+}
+
+
+/* =================================
+   DESKTOP HIDE BUTTON
+================================= */
+
+@media (min-width: 768px) {
+
+    .show-player-button {
+        right: 0;
+    }
+
+}
+
+
+/* Hide button */
+
+.hide-player-button {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    color: #b58b9a;
+}
+
+.hide-player-button:hover {
+    background: #fff0f4;
+    color: #d47f9c;
+}
+
+
+/* Unhide button */
+
+.show-player-button {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translate(100%, -50%);
+
+    width: 36px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #d98ba8;
+    color: white;
+
+    border: none;
+    border-radius: 14px 0 0 14px;
+
+    box-shadow: -3px 4px 15px rgba(174, 111, 132, 0.2);
+
+    cursor: pointer;
+    z-index: 10000;
+
+    transition: transform 0.4s ease;
+}
+
+.show-player-button svg {
+    width: 20px;
+    height: 20px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* =================================
+   PLAYER HIDDEN STATE
+================================= */
+
+.music-player {
+    transition: transform 0.4s ease;
+}
+
+.music-player.is-hidden {
+    transform: translateX(calc(100% + 40px));
+}
+
+.show-player-button.is-visible {
+    transform: translate(0, -50%);
+}
+
+
+/* =================================
+   DESKTOP HIDE BUTTON
+================================= */
+
+@media (min-width: 768px) {
+
+    .show-player-button {
+        right: 0;
+    }
+
+}
