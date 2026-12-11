@@ -468,7 +468,11 @@ button {
     }
 
     .volume-control input {
-        width: 35px;
+    width: 75px;
+    min-width: 75px;
+    height: 28px;
+    cursor: pointer;
+    touch-action: pan-y;
     }
 
     .progress-row {
