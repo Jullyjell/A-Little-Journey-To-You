@@ -417,3 +417,63 @@ button {
     }
 
 }
+
+/* MOBILE COMPACT PLAYER */
+@media screen and (max-width: 480px) {
+
+    .music-player {
+        width: calc(100% - 40px);
+        max-width: 340px;
+        bottom: 14px;
+        padding: 10px 12px 8px;
+        border-radius: 17px;
+    }
+
+    .record-art {
+        width: 36px;
+        height: 36px;
+    }
+
+    .record-art span {
+        font-size: 19px;
+    }
+
+    .playlist-name {
+        font-size: 7px;
+    }
+
+    .track-title {
+        font-size: 12px;
+    }
+
+    .track-artist {
+        font-size: 10px;
+    }
+
+    .player-controls {
+        margin-top: 7px;
+        gap: 11px;
+    }
+
+    .play-button {
+        width: 33px;
+        height: 33px;
+    }
+
+    .icon-button {
+        width: 25px;
+        height: 25px;
+    }
+
+    .volume-control input {
+        width: 35px;
+    }
+
+    .progress-row {
+        margin-top: 7px;
+    }
+
+    .player-hint {
+        display: none;
+    }
+}
