@@ -300,24 +300,109 @@ button {
    9. MOBILE RESPONSIVE
 ================================= */
 
+
+/* =================================
+   MOBILE MUSIC PLAYER
+================================= */
+
 @media (max-width: 480px) {
 
     .music-player {
+        position: fixed;
+        left: 50%;
         bottom: 12px;
-        padding: 14px 15px 11px;
-        border-radius: 19px;
+        transform: translateX(-50%);
+
+        width: calc(100% - 24px);
+
+        padding: 11px 13px 9px;
+        border-radius: 18px;
     }
 
+    /* Track information */
+
+    .player-topline {
+        gap: 10px;
+    }
+
+    .record-art {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+    }
+
+    .record-art span {
+        font-size: 21px;
+    }
+
+    .playlist-name {
+        font-size: 7px;
+        margin-bottom: 3px;
+    }
+
+    .track-title {
+        font-size: 12px;
+    }
+
+    .track-artist {
+        font-size: 10px;
+        margin-top: 2px;
+    }
+
+    /* Music controls */
+
     .player-controls {
-        gap: 15px;
+        margin-top: 9px;
+        gap: 13px;
+    }
+
+    .play-button {
+        width: 36px;
+        height: 36px;
+    }
+
+    .icon-button {
+        width: 28px;
+        height: 28px;
+    }
+
+    .icon-button svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    /* Volume */
+
+    .volume-control {
+        gap: 4px;
+        margin-left: 2px;
+    }
+
+    .volume-control svg {
+        width: 15px;
+        height: 15px;
     }
 
     .volume-control input {
-        width: 48px;
+        width: 42px;
+    }
+
+    /* Progress */
+
+    .progress-row {
+        margin-top: 9px;
+        gap: 6px;
+        font-size: 8px;
+    }
+
+    /* Hint */
+
+    .player-hint {
+        margin-top: 7px;
+        font-size: 8px;
     }
 
 }
-
 
 /* =================================
    10. REDUCED MOTION
