@@ -31,7 +31,7 @@ document.addEventListener("keydown", (event) => {
 
 // GO TO ENDING PAGE
 continueEnding.addEventListener("click", () => {
-    window.location.href = "ending.html";
+    window.parent.document.getElementById("journeyFrame").src = "ending.html";
 });
 
 // DREAMY LOVE RAIN

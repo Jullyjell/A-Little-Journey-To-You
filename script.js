@@ -153,15 +153,16 @@ confessionRevealButton.addEventListener("click", function () {
 });
 
 // CONFESSION ANSWERS
+
 yesButton.addEventListener("click", function () {
 
-    window.location.href = "yes.html";
+    window.parent.document.getElementById("journeyFrame").src = "yes.html";
 
 });
 
 maybeButton.addEventListener("click", function () {
 
-    window.location.href = "maybe.html";
+    window.parent.document.getElementById("journeyFrame").src = "maybe.html";
 
 });
 

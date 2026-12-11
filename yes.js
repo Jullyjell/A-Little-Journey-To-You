@@ -232,7 +232,7 @@ nextScrapbook.addEventListener("click", () => {
         currentMemory++;
         showMemory(currentMemory);
     } else {
-        window.location.href = "ending.html?from=yes";
+        window.parent.document.getElementById("journeyFrame").src = "ending.html?from=yes";
     }
 });
 
